@@ -1,2 +1,2 @@
 # Sistem Manajemen Toko Retail
-Ini merupakan folder tugas Java Project terkait khusus untuk Group 2 - T5BA 
+This is an Assignment Folder about a Java Project for making Retail Managemennt 
